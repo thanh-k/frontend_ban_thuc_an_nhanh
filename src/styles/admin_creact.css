@@ -1,0 +1,124 @@
+.admin-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 24px 28px;
+  box-shadow: 0 14px 34px rgba(17, 24, 39, 0.12);
+  border: 1px solid var(--border);
+}
+.admin-form {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  grid-row-gap: 18px;
+  grid-column-gap: 28px;
+  align-items: flex-start;
+}
+
+.admin-form .form-row {
+  display: contents; /* để label 1 cột – input 1 cột */
+}
+
+.admin-form label {
+  font-size: 14px;
+  color: var(--muted);
+  padding-top: 8px;
+}
+
+.admin-form input,
+.admin-form select,
+.admin-form textarea {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 10px 12px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease,
+    background-color 0.15s ease;
+}
+
+.admin-form input::placeholder,
+.admin-form textarea::placeholder {
+  color: #9ca3af;
+}
+
+.admin-form input:focus,
+.admin-form select:focus,
+.admin-form textarea:focus {
+  border-color: #f7a10a;
+  box-shadow: 0 0 0 1px rgba(247, 161, 10, 0.35);
+  background-color: #ffffff;
+}
+
+.admin-form textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+.radio-group {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 8px 0;
+}
+
+.radio-group input[type="radio"] {
+  accent-color: #f7a10a;
+}
+.alert {
+  grid-column: 1 / -1; /* chiếm full 2 cột */
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.alert-error {
+  background: rgba(255, 77, 79, 0.10);
+  color: #b42318;
+  border: 1px solid rgba(255, 77, 79, 0.35);
+}
+
+.alert-success {
+  background: rgba(82, 196, 26, 0.10);
+  color: #167d34;
+  border: 1px solid rgba(82, 196, 26, 0.30);
+}
+.form-actions {
+  grid-column: 2 / 3;
+  display: flex;
+  justify-content: flex-start;
+  padding-top: 8px;
+}
+
+.btn-primary,
+.btn-secondary {
+  border-radius: 999px;
+  padding: 8px 20px;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.12s ease, box-shadow 0.12s ease,
+    background-color 0.12s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(120deg, #ffb400, #ff7a00);
+  color: #1b1b1b;
+  box-shadow: 0 8px 18px rgba(255, 140, 0, 0.4);
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(255, 140, 0, 0.6);
+}
+
+.btn-secondary {
+  background: #fff1e6;
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.btn-secondary:hover {
+  background: #ffe6d1;
+}

@@ -1,0 +1,703 @@
+/* =========================
+   HERO
+   ========================= */
+.hero {
+  position: relative;
+  padding: 56px 0 72px; /* thoáng hơn một chút */
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top left, rgba(255, 106, 0, 0.35), transparent 55%),
+    radial-gradient(circle at bottom right, rgba(255, 255, 255, 0.05), transparent 55%);
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background-image: url("https://images.pexels.com/photos/4109132/pexels-photo-4109132.jpeg");
+  background-size: cover;
+  background-position: center;
+  mix-blend-mode: soft-light;
+  opacity: 0.36;
+  pointer-events: none;
+}
+
+.hero-inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1.1fr);
+  gap: 36px;
+  align-items: stretch;
+}
+
+.hero-content {
+  padding-top: 12px;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  background: rgba(24, 27, 34, 0.9);
+  border: 1px solid var(--border);
+  color: var(--muted);
+}
+
+.hero-badge::before {
+  content: "★";
+  color: #ffd54f;
+  font-size: 10px;
+}
+
+.hero h1 {
+  margin: 14px 0 10px;
+  font-size: 38px;
+  line-height: 1.15;
+}
+
+.hero h1 span {
+  background: linear-gradient(135deg, #ffb300, #ff6a00);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero-subtitle {
+  color: var(--muted);
+  font-size: 14px;
+  max-width: 540px;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 20px 0 18px;
+  flex-wrap: wrap;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 32px;
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.hero-stats strong {
+  display: block;
+  font-size: 20px;
+  color: var(--text);
+}
+
+/* Hero card */
+.hero-card {
+  background: radial-gradient(circle at top, #262a36 0, #161822 40%, #10121a 100%);
+  border-radius: 24px;
+  padding: 22px 22px 20px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.hero-card-tag {
+  display: inline-flex;
+  align-self: flex-start;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  text-transform: uppercase;
+  background: rgba(255, 106, 0, 0.12);
+  color: #ffb46d;
+  margin-bottom: 8px;
+}
+
+.hero-card h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.hero-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.hero-card li {
+  position: relative;
+  padding-left: 14px;
+  margin-bottom: 6px;
+}
+
+.hero-card li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #ffb300;
+}
+
+.hero-card-footer {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.price-current {
+  display: block;
+  font-weight: 700;
+  font-size: 20px;
+  color: #ffb300;
+}
+
+.price-old {
+  display: block;
+  font-size: 12px;
+  text-decoration: line-through;
+  color: var(--muted);
+}
+
+/* =========================
+   FEATURES
+   ========================= */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.feature-item {
+  background: var(--card-bg);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 26px rgba(17, 24, 39, 0.08);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.feature-media {
+  flex: 0 0 88px;
+  height: 72px;
+  border-radius: 14px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  box-shadow: 0 10px 24px rgba(17, 24, 39, 0.12);
+}
+
+/* 3 hình khác nhau cho từng khung */
+.feature-media-space {
+  background-image: url("https://images.pexels.com/photos/262047/pexels-photo-262047.jpeg");
+}
+
+.feature-media-fresh {
+  background-image: url("https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg");
+}
+
+.feature-media-service {
+  background-image: url("https://images.pexels.com/photos/262978/pexels-photo-262978.jpeg");
+}
+
+.feature-body h3 {
+  margin: 0 0 4px;
+  font-size: 16px;
+}
+
+.feature-body p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* Responsive features */
+@media (max-width: 992px) {
+  .features-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* =========================
+   MÓN NỔI BẬT + GIỜ MỞ CỬA
+   ========================= */
+.home-menu-highlight {
+  padding: 40px 0 50px;
+}
+
+/* 2 cột: bên trái món, bên phải giờ mở cửa */
+.home-menu-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2.1fr) minmax(0, 1fr);
+  gap: 32px;
+  align-items: flex-start;
+}
+
+.home-menu-main {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* tiêu đề section */
+.home-menu-main .section-title {
+  margin-bottom: 10px;
+}
+
+/* 2 card món nằm cạnh nhau */
+.home-menu-main .menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(260px, 1fr));
+  gap: 20px;
+  justify-content: flex-start;
+}
+
+/* card giờ mở cửa */
+.home-menu-side {
+  display: flex;
+  align-items: stretch;
+}
+
+.home-menu-side .home-about-card {
+  width: 100%;
+}
+
+/* card giờ mở cửa có thêm phần "extra" để cao cho đều với 2 card món */
+.home-open-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* khối thông tin thêm phía dưới trong card giờ mở cửa */
+.home-open-extra {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.home-open-extra div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.home-open-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--muted);
+}
+
+.home-open-text {
+  font-size: 13px;
+}
+
+/* nút "Xem toàn bộ thực đơn" bên dưới hàng */
+.home-menu-cta {
+  margin-top: 24px;
+  text-align: center;
+}
+
+.btn-menu-full {
+  display: inline-block;
+  padding-inline: 40px;  /* kéo nút dài hơn nhưng vẫn giữ style gốc */
+}
+
+/* =========================
+   VỀ FAST FOOD RESTAURANT
+   ========================= */
+/* Home about */
+.home-about {
+  padding: 32px 0 40px; /* giảm bớt chiều cao một chút */
+  background: var(--bg);
+}
+
+/* container vẫn full như 2 khung trên */
+.home-about-inner {
+  display: block;
+}
+
+/* section này không thu hẹp container nữa */
+.home-about-single {
+  max-width: 100%;
+  margin: 0;
+}
+
+/* THU HẸP KHỐI CHỮ ĐỂ DÒNG KHÔNG QUÁ DÀI */
+.home-about-text {
+  max-width: 900px;    
+}
+
+.home-about-text h2 {
+  margin: 0 0 10px;
+  font-size: 22px;
+}
+
+.home-about-text p {
+  margin: 0 0 12px;
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.home-about-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+
+/* dùng chung cho card giờ mở cửa ở trên */
+.home-about-card {
+  background: var(--card-bg);
+  box-shadow: 0 10px 26px rgba(0,0,0,0.08);
+  border-radius: var(--radius-lg);
+  padding: 18px 20px;
+  border: 1px solid var(--border);
+}
+
+/* =========================
+   BLOG
+   ========================= */
+.home-blog {
+  padding: 40px 0 50px;
+  background: var(--bg);
+}
+
+/* khoảng cách giữa blog card */
+.home-blog .blog-grid {
+  gap: 18px;
+}
+
+/* =========================
+   BOOKING CTA
+   ========================= */
+.home-booking-cta {
+  padding: 40px 0 50px;
+}
+
+.home-booking-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.home-booking-inner p {
+  max-width: 520px;
+  color: var(--muted);
+}
+
+.home-booking-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* CTA chung ở giữa */
+.section-center-cta {
+  text-align: center;
+  margin-top: 18px;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+@media (max-width: 992px) {
+  .hero-inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .home-menu-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .home-menu-main .menu-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .home-booking-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+/* Hero combo card – bố cục có hình */
+.hero-card-body {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 18px;
+  align-items: stretch;
+  margin-top: 8px;
+}
+
+.hero-card-image {
+  border-radius: 18px;
+  background-image: url("https://images.pexels.com/photos/4109134/pexels-photo-4109134.jpeg");
+  background-size: cover;
+  background-position: center;
+  min-height: 140px;
+  box-shadow: 0 16px 34px rgba(0,0,0,0.10);
+}
+
+.hero-card-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+/* Hình trong hero combo card */
+.hero-card-media {
+  width: 100%;
+  height: 140px;
+  border-radius: 16px;
+  overflow: hidden;
+  margin: 8px 0 12px;
+}
+
+.hero-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Mobile: combo card xếp dọc */
+@media (max-width: 768px) {
+  .hero-card-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero-card-image {
+    min-height: 180px;
+  }
+}
+/* Khối Về Fast Food + Giờ mở cửa */
+.home-about {
+  padding: 40px 0 50px;
+  background: var(--bg);
+}
+
+/* ĐẶT 2 CỘT: Về Fast Food (trái) + Giờ mở cửa (phải) */
+.home-about-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1.1fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+/* Text bên trái */
+.home-about-text {
+  max-width: 540px;
+}
+
+/* Card giờ mở cửa bên phải luôn cao hết hàng */
+.home-about-card {
+  background: var(--card-bg);
+  box-shadow: 0 10px 26px rgba(0,0,0,0.08);
+  border-radius: 16px;
+  padding: 18px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.hero-badge-theme{
+  background: rgba(255, 122, 0, 0.12);
+  color: #ff6a00;
+  border: 1px solid rgba(255, 122, 0, 0.25);
+}
+
+.hero-card-theme{
+  background: #fff;
+  border: 1px solid rgba(255, 122, 0, 0.18);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.08);
+}
+
+.hero-card-tag-theme{
+  background: rgba(255, 122, 0, 0.12);
+  color: #ff6a00;
+  border: 1px solid rgba(255, 122, 0, 0.25);
+}
+/* ===== Select theme giống input ===== */
+.select-theme {
+  position: relative;
+  width: 100%;
+}
+
+.select-theme select {
+  width: 100%;
+  height: 48px;
+  padding: 0 44px 0 18px;
+  border-radius: 999px;
+  border: 1.5px solid #ffd2a8;   /* viền cam nhạt */
+  background-color: #fff;
+  color: #333;
+  font-size: 15px;
+  appearance: none;              /* xoá mũi tên mặc định */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.select-theme select:focus {
+  outline: none;
+  border-color: #ff8a00;
+  box-shadow: 0 0 0 3px rgba(255, 138, 0, 0.15);
+}
+
+/* mũi tên dropdown custom */
+.select-theme::after {
+  content: "▾";
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 14px;
+  color: #ff8a00;
+  pointer-events: none;
+}
+/* ================= KIOSK HEADER ================= */
+
+.kiosk-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #ffffff;
+  border-bottom: 1px solid #eee;
+}
+
+.kiosk-header-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.kiosk-brand {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+}
+
+.kiosk-brand-main {
+  background: #ff8a00;
+  color: #111;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 999px;
+  letter-spacing: 1px;
+}
+
+.kiosk-brand-sub {
+  font-weight: 800;
+  color: #111;
+  letter-spacing: 1px;
+}
+
+.kiosk-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ================= LINKS ================= */
+
+.kiosk-link {
+  text-decoration: none;
+  color: #111;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  font-weight: 700;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.kiosk-link.active {
+  background: linear-gradient(135deg, #ff8a00, #ffb703);
+  border-color: transparent;
+}
+
+/* ================= SEARCH ================= */
+
+.kiosk-search-form {
+  display: flex;
+  align-items: center;
+  background: #f9fafb;
+  border: 1px solid #ddd;
+  border-radius: 999px;
+  padding: 2px 6px 2px 12px;
+  height: 36px;
+}
+
+.kiosk-search-form input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  width: 140px;
+}
+
+.kiosk-search-form input::placeholder {
+  color: #9ca3af;
+}
+
+.kiosk-search-btn {
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: #ff8a00;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+}
+
+.kiosk-search-btn:hover {
+  color: #ff6a00;
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 768px) {
+  .kiosk-header-inner {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .kiosk-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .kiosk-search-form {
+    flex: 1;
+  }
+
+  .kiosk-search-form input {
+    width: 100%;
+  }
+}

@@ -1,0 +1,670 @@
+/* ================================================
+   1) ADMIN LAYOUT – CHUNG CHO OWNER + BRANCH + STAFF
+   ================================================ */
+
+.page-admin {
+  padding: 32px 0 40px;
+}
+
+/* — Header — */
+.admin-header {
+  padding: 16px 0 10px;
+  background: radial-gradient(circle at top left, #fff1e6 0, var(--bg) 45%, #ffffff 100%);
+}
+
+.admin-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.admin-header-left {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.admin-header-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #f97316;
+}
+
+.admin-header-logo .dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: #f97316;
+  box-shadow: 0 0 10px rgba(249, 115, 22, 0.8);
+}
+
+.admin-header-tagline {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.admin-header-right {
+  display: flex;
+  align-items: center;
+}
+
+.admin-header-link {
+  font-size: 11px;
+  border-radius: 999px;
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid var(--border);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.10);
+}
+
+.admin-header-link:hover {
+  color: var(--text);
+  border-color: var(--primary);
+  background: rgba(249, 115, 22, 0.15);
+}
+
+/* Shell layout */
+.admin-shell {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.admin-sidebar {
+  background: var(--bg-soft);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  padding: 18px 16px;
+  position: sticky;
+  top: 110px;
+}
+
+/* Sidebar navigation */
+.admin-nav-section-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin: 18px 0 6px;
+}
+
+.admin-nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.admin-nav-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7px 10px;
+  gap: 6px;
+  border-radius: 999px;
+  font-size: 13px;
+  color: #374151;
+  border: 1px solid transparent;
+  text-decoration: none;
+}
+
+.admin-nav-link:hover {
+  color: var(--text);
+  border-color: var(--border);
+  background: #fff1e6;
+}
+
+.admin-nav-link.active {
+  color: var(--text);
+  border-color: var(--primary);
+  background: rgba(255, 106, 0, 0.14);
+}
+
+/* Main panel */
+.admin-main {
+  background: var(--bg-soft);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  padding: 20px;
+  box-shadow: var(--shadow-soft);
+}
+
+/* ================================================
+   2) CARD + GRID + TABLE – DÙNG CHUNG
+   ================================================ */
+
+.admin-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.admin-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.admin-card {
+  background: rgba(9, 11, 17, 0.96);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  padding: 14px;
+  font-size: 13px;
+}
+
+.admin-card-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.admin-card-sub {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Table */
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-table th, .admin-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.admin-table tr:hover td {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+/* Inputs */
+.admin-select,
+.admin-input {
+  background: rgba(5, 6, 10, 0.9);
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  font-size: 12px;
+  padding: 5px 9px;
+  color: var(--text);
+}
+
+/* ================================================
+   3) BUTTON – DÙNG CHUNG TOÀN HỆ ADMIN
+   ================================================ */
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: none;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(135deg, #f97316, #fbbf24);
+  color: #050509;
+}
+
+.btn-ghost {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  border: 1px solid var(--border);
+  background: #ffffff;
+  color: var(--text);
+}
+
+.btn-ghost.btn-xs {
+  padding: 4px 10px;
+  font-size: 11px;
+}
+
+/* ================================================
+   4) RESPONSIVE CHUNG
+   ================================================ */
+
+@media (max-width: 992px) {
+  .admin-shell {
+    grid-template-columns: 1fr;
+  }
+  .admin-sidebar {
+    position: static;
+    order: -1;
+  }
+}
+
+@media (max-width: 768px) {
+  .admin-grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .admin-grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ================================================
+   5) OWNER PAGE – FULL WIDTH, MỖI BẢNG 1 HÀNG
+   ================================================ */
+
+.owner-two-col {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  .owner-two-col {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ================================================
+   6) BRANCH PAGE
+   ================================================ */
+
+.branch-two-col {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 20px;
+}
+
+@media (max-width: 1024px) {
+  .branch-two-col {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ================================================
+   7) DASHBOARD – KPI + TOP SELLERS
+   ================================================ */
+
+/* KPI hàng đầu – luôn 3 cột desktop */
+.admin-dashboard-kpis {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .admin-dashboard-kpis {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .admin-dashboard-kpis {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Hàng dưới: Đặt bàn hôm nay + Món bán chạy */
+.admin-dashboard-row {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 18px;
+}
+
+@media (max-width: 1024px) {
+  .admin-dashboard-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Món bán chạy */
+.top-seller-list {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.top-seller-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.top-seller-thumb {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background-size: cover;
+  background-position: center;
+  flex-shrink: 0;
+}
+
+.top-seller-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.top-seller-name {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.top-seller-detail {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.top-seller-branch {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.55);
+}
+/* ===== Staff out-of-stock cards ===== */
+.staff-outofstock-card {
+  transition: border-color 0.15s ease, box-shadow 0.15s ease,
+    background 0.15s ease;
+}
+
+.staff-outofstock-card-off {
+  border-color: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 0 0 1px rgba(248, 113, 22, 0.22);
+  background: radial-gradient(
+    circle at top left,
+    rgba(248, 113, 22, 0.14),
+    rgba(9, 11, 17, 0.96)
+  );
+}
+
+.staff-toggle-row {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.staff-toggle-text {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.staff-toggle-text strong {
+  color: var(--text);
+}
+
+/* ===== Nút gạt On/Off ===== */
+.toggle-switch {
+  position: relative;
+  width: 46px;
+  height: 24px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: rgba(9, 11, 17, 0.95);
+  padding: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  outline: none;
+}
+
+.toggle-track {
+  position: absolute;
+  inset: 2px;
+  border-radius: inherit;
+  background: radial-gradient(
+    circle at 0% 50%,
+    rgba(255, 255, 255, 0.18),
+    transparent
+  );
+  transition: background 0.15s ease;
+}
+
+.toggle-thumb {
+  position: relative;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: #fff;
+  transform: translateX(3px);
+  transition: transform 0.18s ease, background 0.18s ease;
+}
+
+/* trạng thái ON = tạm thời hết */
+.toggle-switch.is-on {
+  border-color: rgba(248, 113, 22, 0.9);
+  background: rgba(248, 113, 22, 0.35);
+}
+
+.toggle-switch.is-on .toggle-track {
+  background: radial-gradient(
+    circle at 100% 50%,
+    rgba(248, 113, 22, 0.8),
+    transparent
+  );
+}
+
+.toggle-switch.is-on .toggle-thumb {
+  transform: translateX(23px);
+  background: #fff7eb;
+}
+
+/* trạng thái OFF = đang bán */
+.toggle-switch.is-off .toggle-thumb {
+  background: #f5f5f5;
+}
+/* ===== Staff – grid món tạm hết ===== */
+.staff-outofstock-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+/* card bên trong: ảnh + text xếp ngang */
+.staff-card-inner {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+/* thumbnail */
+.staff-dish-thumb {
+  width: 80px;
+  height: 80px;
+  border-radius: 16px;
+  flex-shrink: 0;
+  background-size: cover;
+  background-position: center;
+}
+
+/* phần text + toggle */
+.staff-card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Mobile: 1 cột, card full rộng nhìn như app */
+@media (max-width: 768px) {
+  .staff-outofstock-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .staff-card-inner {
+    align-items: center;
+  }
+
+  .staff-dish-thumb {
+    width: 72px;
+    height: 72px;
+  }
+}
+/* =============== OWNER PAGE FIX =============== */
+
+/* Mặc định: tất cả các bảng trên Owner page = 1 cột */
+.owner-two-col,
+.admin-grid-3 {
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 20px !important;
+}
+
+/* Tablet nhỏ và điện thoại: giữ nguyên 1 cột */
+@media (max-width: 1199px) {
+  .owner-two-col,
+  .admin-grid-3 {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Giảm padding cho mobile */
+@media (max-width: 600px) {
+  .admin-card {
+    padding: 14px 12px !important;
+  }
+}
+/* ================================
+   FIX KPI 3 Ô THẲNG HÀNG
+   ================================ */
+.admin-dashboard-kpis {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 16px !important;
+}
+
+/* Tablet: 2 cột */
+@media (max-width: 992px) {
+  .admin-dashboard-kpis {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+/* Mobile: 1 cột */
+@media (max-width: 576px) {
+  .admin-dashboard-kpis {
+    grid-template-columns: 1fr !important;
+  }
+}
+.staff-table-orders-layout {
+  display: grid;
+  grid-template-columns: 1.7fr 1.1fr;
+  gap: 24px;
+}
+
+.staff-table-orders-detail {
+  background: #05070d;
+  border-radius: 20px;
+  padding: 20px 24px;
+}
+
+.staff-table-orders-list .row-selected {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.staff-table-orders-detail .menu-cart-item-note {
+  font-size: 12px;
+  opacity: 0.8;
+}
+.staff-table-orders-detail .menu-cart-item-qty {
+  font-size: 13px;
+  font-weight: 600;
+  margin-right: 8px;
+}
+/* Nhãn trạng thái thanh toán trong bảng đơn tại bàn */
+.payment-status-pill {
+  display: inline-block;
+  margin-left: 4px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* Chưa thanh toán – màu cam/đỏ nhẹ */
+.payment-status-pill.unpaid {
+  color: #c05621;           /* chữ cam đậm */
+  background-color: #fff7ed; /* nền cam rất nhạt */
+}
+
+/* Đã thanh toán – màu xanh */
+.payment-status-pill.paid {
+  color: #047857;            /* xanh đậm */
+  background-color: #ecfdf5; /* nền xanh rất nhạt */
+}
+.delivery-toggle {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  border: 1px solid transparent;
+  background: transparent;
+  cursor: pointer;
+}
+
+.delivery-toggle.on,
+.delivery-toggle-label.on {
+  color: #37d67a; /* xanh */
+  border-color: #37d67a;
+}
+
+.delivery-toggle.off,
+.delivery-toggle-label.off {
+  color: #ff4d4f; /* đỏ */
+  border-color: #ff4d4f;
+}
+.staff-outofstock-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.staff-outofstock-search input {
+  min-width: 260px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: none;
+  background: #ffffff;
+  color: var(--text);
+}
+
+.staff-outofstock-pagination {
+  margin-top: 20px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+}
+
+.staff-page-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.staff-page-btn {
+  min-width: 36px;
+  height: 32px;
+  border-radius: 999px;
+  border: none;
+  background: #141824;
+  color: var(--text);
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.staff-page-btn.active {
+  background: #ff9f1c;
+  color: #000;
+}

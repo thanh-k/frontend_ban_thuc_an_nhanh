@@ -1,0 +1,97 @@
+
+/* About page layout */
+.page-about .about-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1.1fr);
+  gap: 24px;
+}
+
+.about-main p {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.about-values {
+  padding-left: 18px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.about-side-card {
+  background: rgba(11, 13, 18, 0.98);
+  border-radius: var(--radius-lg);
+  padding: 14px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.about-side-card h3 {
+  margin: 0 0 6px;
+  font-size: 15px;
+}
+
+/* Contact page */
+.contact-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.2fr);
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.contact-info p {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.contact-map-placeholder {
+  margin-top: 10px;
+  padding: 14px;
+  border-radius: var(--radius-lg);
+  border: 1px dashed rgba(255, 255, 255, 0.25);
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* Contact & shared form controls */
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.contact-form,
+.booking-form {
+  background: var(--card-bg);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.10);
+  border-radius: var(--radius-lg);
+  padding: 18px 18px 20px;
+  border: 1px solid var(--border);
+}
+
+.contact-form input,
+.contact-form textarea,
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: #ffffff;
+  color: var(--text);
+  font-size: 13px;
+}
+
+.contact-form textarea,
+.booking-form textarea {
+  border-radius: 14px;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder,
+.booking-form input::placeholder,
+.booking-form textarea::placeholder {
+  color: #9ca3af;
+}

@@ -1,0 +1,115 @@
+.about-layout {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 32px;
+  margin-top: 30px;
+}
+
+.about-main-img {
+  width: 100%;
+  border-radius: 16px;
+  margin-bottom: 20px;
+}
+
+.about-main h2 {
+  margin-top: 24px;
+}
+
+.about-values li {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.about-side-card {
+  background: rgba(15, 15, 20, 0.9);
+  border-radius: 16px;
+  padding: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 20px;
+}
+
+.side-with-image img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+/* ===== ABOUT PAGE – FIX MÀU KHUNG ===== */
+
+.page-about {
+  background: #fff7ef;
+}
+
+/* Layout */
+.about-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 32px;
+}
+
+/* MAIN */
+.about-main {
+  background: transparent;
+}
+
+.about-main-img {
+  width: 100%;
+  border-radius: 16px;
+  margin-bottom: 24px;
+}
+
+/* ===== SIDEBAR CARD (FIX ĐEN -> SÁNG) ===== */
+.about-side-card {
+  background: #ffffff;                /* ❌ bỏ nền đen */
+  color: #1f2937;                     /* chữ tối */
+  border-radius: 18px;
+  padding: 20px;
+  margin-bottom: 24px;
+  border: 1px solid #ffd6a5;          /* viền cam nhạt */
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* Card có ảnh */
+.about-side-card img,
+.about-side-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 14px;
+}
+
+/* Title */
+.about-side-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+/* Text */
+.about-side-card p,
+.about-side-card li {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #374151;
+}
+
+/* List */
+.about-side-card ul {
+  padding-left: 18px;
+  margin: 0;
+}
+
+.about-side-card li {
+  margin-bottom: 6px;
+}
+
+/* Button */
+.about-side-card .btn-primary {
+  margin-top: 12px;
+  background: linear-gradient(135deg, #ff7a18, #ffb347);
+  border: none;
+  border-radius: 999px;
+  font-weight: 600;
+  box-shadow: 0 6px 16px rgba(255,122,24,0.35);
+}

@@ -1,0 +1,170 @@
+
+/* Search page */
+.page-search .search-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.page-search .search-bar input {
+  flex: 1;
+  min-width: 220px;
+  padding: 8px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: #ffffff;
+  color: var(--text);
+}
+
+.search-results {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.2fr);
+  gap: 18px;
+}
+
+.search-results h2 {
+  margin: 0 0 6px;
+  font-size: 18px;
+}
+
+.search-results ul {
+  padding-left: 18px;
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.search-col p {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* Booking page */
+.page-booking .booking-form {
+  /* styles shared trong contact.css */
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .hero-inner {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.1fr);
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .home-about-inner,
+  .page-about .about-layout,
+  .contact-layout,
+  .blog-detail-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .menu-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .blog-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .search-results {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .footer-cols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .top-bar-inner {
+    flex-direction: column;
+    gap: 4px;
+    align-items: flex-start;
+  }
+
+  .header-inner {
+    padding: 10px 0;
+  }
+
+  .nav-toggle-label {
+    display: inline-flex;
+  }
+
+  .nav {
+    position: absolute;
+    inset: 54px 0 auto 0;
+    background: rgba(3, 4, 8, 0.98);
+    padding: 10px 16px 12px;
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .nav-toggle:checked ~ .nav {
+    display: flex;
+  }
+
+  .nav-order-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero {
+    padding-top: 32px;
+  }
+
+  .hero-inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero-card {
+    margin-top: 8px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .hero-stats {
+    justify-content: space-between;
+    gap: 18px;
+  }
+
+  .features-grid,
+  .menu-grid,
+  .blog-grid,
+  .footer-cols {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .menu-item {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .form-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 26px;
+  }
+
+  .hero-card {
+    padding: 16px 14px 14px;
+  }
+
+  .feature-item,
+  .menu-item,
+  .about-side-card,
+  .contact-form,
+  .booking-form {
+    padding: 14px;
+  }
+}
